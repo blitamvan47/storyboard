@@ -1,0 +1,14 @@
+
+{
+  "name": "ai-storyboard-generator-secure",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Secure backend for AI Storyboard Generator",
+  "dependencies": {
+    "@google/genai": "^1.12.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.5",
+    "typescript": "^5.3.3"
+  }
+}
